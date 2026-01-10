@@ -1,6 +1,111 @@
-
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Shared */
 .font-inter {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
+}
+
+.btn {
+  background-color: #30b868;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* Main */
+
+header {
+  margin: 16px 0;
+}
+
+nav {
+  max-width: 1333px;
+  padding: 0 24px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 32px;
+}
+
+nav .menu li a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 16px;
+}
+
+main {
+  width: 100%;
+}
+
+/* Hero */
+#hero {
+  background-image: url("../assets/hero-bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 115px 120px 180px;
+  color: white;
+  margin-bottom: 60px;
+}
+
+#hero .hero-content {
+  text-align: center;
+}
+
+#hero .hero-content .pop-up {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#hero .hero-content .pop-up .early-access {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #2f855a;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.hero-content h1 {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 84px;
+  margin-bottom: 16px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.hero-content .highlight {
+  color: #30b868;
+  font-weight: 700;
 }
