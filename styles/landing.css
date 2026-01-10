@@ -34,8 +34,7 @@ header {
 }
 
 nav {
-  max-width: 1333px;
-  padding: 0 24px;
+  max-width: 1340px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
@@ -108,4 +107,122 @@ main {
 .hero-content .highlight {
   color: #30b868;
   font-weight: 700;
+}
+
+/* Notes */
+
+#notes {
+  max-width: 1340px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#notes .text-container {
+  margin-bottom: 44px;
+}
+
+#notes .text-container h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #001931;
+  margin-bottom: 16px;
+}
+
+#notes .text-container p {
+  font-size: 16px;
+  color: #627382;
+}
+
+#notes .card-container {
+  display: flex;
+  gap: 24px;
+}
+
+#notes .card-container .card {
+  width: 322px;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 69px 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+#notes .card-container .card .logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ff5a5a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#notes .card-container .card h3 {
+  margin-top: 16px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+#notes .card-container .card p {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 20px;
+  color: #627382;
+}
+
+/* Solution */
+
+#solution {
+  max-width: 1340px;
+  margin: 0 auto;
+  margin-top: 120px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+#solution .image-container {
+  width: 600px;
+  height: 600px;
+}
+
+#solution .text-container h3 {
+  font-size: 16px;
+  color: #30b868;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+#solution .text-container h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #001931;
+  margin-bottom: 16px;
+}
+
+#solution .text-container p {
+  font-size: 16px;
+  color: #627382;
+  list-style: 20px;
+}
+
+#solution .text-container .checklist {
+  margin-top: 40px;
+  list-style: none;
+  padding: 0;
+}
+
+#solution .text-container .checklist img {
+  width: 20px;
+  height: 20px;
+}
+
+#solution .text-container .checklist li {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
