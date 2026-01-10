@@ -11,13 +11,28 @@
 }
 
 .btn {
-  background-color: #30b868;
+  background-color: #469165;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   color: white;
   font-size: 16px;
   font-weight: 600;
   padding: 16px;
-  border: none;
   border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.secondary-btn{
+  background-color: transparent;
+  display: inline-flex;
+  align-items: center;
+  padding: 16px;
+  border-radius: 4px;
+  gap: 10px;
+  color: #ffffff;
+  border: 2px solid #ffffff;
   cursor: pointer;
 }
 
@@ -226,3 +241,87 @@ main {
   align-items: center;
   gap: 6px;
 }
+
+/* Challenge */
+
+#challenge {
+  max-width: 1340px;
+  margin: 0 auto;
+  background-color: #F7F6F2;
+  text-align: center;
+  border-radius: 12px;
+}
+
+#challenge .content {
+  margin-top: 120px;
+  padding: 80px 40px;
+}
+
+#challenge .content h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #001931;
+  margin-bottom: 16px;
+}
+
+#challenge .content p {
+  font-size: 16px;
+  color: #627382;
+  line-height: 24px;
+}
+
+#challenge .content .btn {
+  margin: 24px 0 16px 0;
+}
+
+/* Footer */
+footer {
+  background-color: #001931;
+  padding: 40px 0;
+  margin-top: 120px;
+  color: white;
+  text-align: center;
+}
+
+footer .footer-text {
+  max-width: 1340px;
+  margin: 0 auto;
+  border-top: 1.5px solid #E5E7EB;
+  padding-top: 30px;
+}
+
+footer .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px;
+}
+
+footer .content p {
+  font-size: 20px;
+}
+
+footer .logo img {
+  width: 139px;
+  height: 60px;
+}
+
+footer .social-links {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+}
+
+
+footer .social-links .icons a {
+  text-decoration: none;
+  background-color: white;
+  color: black;
+  padding: 4px;
+  border-radius: 50%;
+  margin: 0 4px;
+}
+
+
